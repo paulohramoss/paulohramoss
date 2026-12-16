@@ -29,7 +29,7 @@
 | **[Eazy](https://github.com/paulohramoss/eazy)** · [live](https://eazydash.vercel.app) | Personal finance PWA — quick entries by voice and receipt photo | JavaScript · Firebase · PWA |
 | **[Maurina OS](https://github.com/paulohramoss/maurina-os)** | Work-order system for an auto repair shop — offline-first, plate lookup | React · TypeScript · Firebase |
 | **[Rota Universitária](https://github.com/paulohramoss/rota-universitaria)** | Ride-sharing app for university students, institutional e-mail sign-up | React · Supabase · Vercel |
-| **[MedAI Analyzer](https://github.com/paulohramoss/analise-exame)** | AI-assisted reading of medical lab results for health professionals | Python · AI |
+| **[Three Health](https://github.com/paulohramoss/analise-exame)** | AI-assisted reading of medical lab results for health professionals | Python · AI |
 | **[ProduzAI](https://github.com/paulohramoss/produzai)** | AI life & productivity coach | React · Vite · TypeScript |
 | **[Scout Futsal](https://github.com/paulohramoss/scout-futsal)** | Live match scouting: court map, reports and export — works offline | HTML · JS · PWA |
 
