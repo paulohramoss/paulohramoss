@@ -26,7 +26,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Eazy](https://github.com/paulohramoss/eazy)** · [live](https://eazydash.vercel.app) | Personal finance PWA — quick entries by voice and receipt photo | JavaScript · Firebase · PWA |
+| **[Eazy](https://github.com/paulohramoss/eazy)** | Personal finance PWA — quick entries by voice and receipt photo | JavaScript · Firebase · PWA |
 | **[Maurina OS](https://github.com/paulohramoss/maurina-os)** | Work-order system for an auto repair shop — offline-first, plate lookup | React · TypeScript · Firebase |
 | **[Rota Universitária](https://github.com/paulohramoss/rota-universitaria)** | Ride-sharing app for university students, institutional e-mail sign-up | React · Supabase · Vercel |
 | **[Three Health](https://github.com/paulohramoss/analise-exame)** | AI-assisted reading of medical lab results for health professionals | Python · AI |
